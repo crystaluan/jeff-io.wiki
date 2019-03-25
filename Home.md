@@ -2,29 +2,23 @@
 
 ## Jeff-IO Documentation
 
-[Serial Communication](https://gitlab.com/6bits/wro-robot/wikis/Serial-Communication-(Raspberry-Pi-to-Arduino))
+[Serial Communication](https://github.com/crystaluan/jeff-io/wiki/Serial-Communication-(Raspberry-Pi-to-Arduino))
 
 ## Arduino Resources
 
-[OSEPP Uno R3 Plus Arduino Board](https://gitlab.com/6bits/wro-robot/wikis/OSEPP-Uno-R3-Plus-Arduino-Board)
+[OSEPP Uno R3 Plus Arduino Board](https://github.com/crystaluan/jeff-io/wiki/OSEPP-Uno-R3-Plus-Arduino-Board)
 
 ## Developer Environment
 
-[How to setup developer environment (Arduino)](https://gitlab.com/6bits/wro-robot/wikis/Setup-Developer-Environment)
-
-## LabView Resources
-
-[LabView - Setting Up Developer Environment](https://gitlab.com/6bits/wro-robot/wikis/LabView-Getting-Started)
-
-[LabView - Interface Tutorial](https://gitlab.com/6bits/wro-robot/wikis/LabView-Interface-Tutorial)
+[How to setup developer environment (Arduino)](https://github.com/crystaluan/jeff-io/wiki/Setup-Developer-Environment)
 
 ## Git/Code Documentation
 
-[Git Basics and Commit Message Standard](https://gitlab.com/6bits/wro-robot/wikis/Git-Basics-and-Commit-Message-Standard)
+[Git Basics and Commit Message Standard](https://github.com/crystaluan/jeff-io/wiki/Git-Basics-and-Commit-Message-Standard)
 
-[Code commenting and documentation standards](https://gitlab.com/6bits/wro-robot/wikis/Code-commenting-and-documentation-standards)
+[Code commenting and documentation standards](https://github.com/crystaluan/jeff-io/wiki/Code-commenting-and-documentation-standards)
 
-[Git Branching Tutorial](https://gitlab.com/6bits/wro-robot/wikis/Git-Branching-Tutorial)
+[Git Branching Tutorial](https://github.com/crystaluan/jeff-io/wiki/Git-Branching-Tutorial)
 
 ## Developer Resources
 
